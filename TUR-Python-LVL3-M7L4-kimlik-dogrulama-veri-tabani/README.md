@@ -45,3 +45,9 @@ pytest
 ## Yazar
 
 Kodland
+
+
+Komutlar:
+/basla
+/profil
+/gelisim
